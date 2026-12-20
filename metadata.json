@@ -1,0 +1,6 @@
+{
+  "name": "EquiPulse Treasury",
+  "description": "AI-powered company stock market investment, portfolio intelligence, financial news, and multi-agent analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
